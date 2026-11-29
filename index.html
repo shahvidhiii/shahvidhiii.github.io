@@ -29,7 +29,7 @@ a{color:inherit;text-underline-offset:4px}
 nav{position:fixed;inset:0 0 auto;z-index:10;background:rgba(6,26,51,.94);border-bottom:2px solid rgba(243,249,251,.14)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
 nav strong{font:750 1.15rem var(--display);white-space:nowrap}
-nav ul{display:flex;gap:24px;list-style:none;overflow-x:auto;font-size:.95rem}
+nav ul{display:flex;gap:24px;list-style:none;font-size:.95rem}
 nav ul a{text-decoration:none;white-space:nowrap;padding:6px 0}
 nav ul a:hover{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px}
 #progress{position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--lime);transform-origin:left;transform:scaleX(0)}
@@ -136,6 +136,9 @@ footer{padding:24px 0;text-align:center;color:var(--mist);font-size:.9rem;backgr
   .top .status{justify-self:start;grid-row:1}
   summary,.depth{padding-inline:22px}
   .court{height:26%}
+}
+@media(max-width:380px){
+  nav ul{gap:8px;font-size:.8rem}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
